@@ -1,0 +1,68 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "base_background_gradient_end",
+      "value": "#FF000000"
+    },
+    {
+      "name": "base_background_gradient_start",
+      "value": "#FF000000"
+    },
+    {
+      "name": "page_background",
+      "value": "#FF000000"
+    },
+    {
+      "name": "text_primary",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#B3FFFFFF"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#66FFFFFF"
+    },
+    {
+      "name": "accent_primary",
+      "value": "#FF3B82F6"
+    },
+    {
+      "name": "accent_play",
+      "value": "#FF22C55E"
+    },
+    {
+      "name": "accent_pause",
+      "value": "#FFFBBF24"
+    },
+    {
+      "name": "control_button_bg",
+      "value": "#33FFFFFF"
+    },
+    {
+      "name": "control_button_pressed",
+      "value": "#4DFFFFFF"
+    },
+    {
+      "name": "play_button_bg",
+      "value": "#FF3B82F6"
+    },
+    {
+      "name": "album_art_bg",
+      "value": "#1AFFFFFF"
+    },
+    {
+      "name": "album_art_icon",
+      "value": "#4DFFFFFF"
+    },
+    {
+      "name": "divider_color",
+      "value": "#1AFFFFFF"
+    }
+  ]
+}

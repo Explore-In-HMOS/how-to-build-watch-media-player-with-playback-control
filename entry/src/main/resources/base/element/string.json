@@ -1,0 +1,128 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "app_name",
+      "value": "Media Remote"
+    },
+    {
+      "name": "session_tag",
+      "value": "AVSession"
+    },
+    {
+      "name": "unknown_title",
+      "value": "Unknown Title"
+    },
+    {
+      "name": "unknown_artist",
+      "value": "Unknown Artist"
+    },
+    {
+      "name": "label_album_art",
+      "value": "Album Art"
+    },
+    {
+      "name": "icon_music_note",
+      "value": "\u266B"
+    },
+    {
+      "name": "btn_previous",
+      "value": "Previous"
+    },
+    {
+      "name": "btn_play",
+      "value": "Play"
+    },
+    {
+      "name": "btn_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "btn_next",
+      "value": "Next"
+    },
+    {
+      "name": "icon_previous",
+      "value": "\u23EE"
+    },
+    {
+      "name": "icon_play",
+      "value": "\u25B6"
+    },
+    {
+      "name": "icon_pause",
+      "value": "\u23F8"
+    },
+    {
+      "name": "icon_next",
+      "value": "\u23ED"
+    },
+    {
+      "name": "state_initial",
+      "value": "INITIAL"
+    },
+    {
+      "name": "state_playing",
+      "value": "PLAYING"
+    },
+    {
+      "name": "state_paused",
+      "value": "PAUSED"
+    },
+    {
+      "name": "state_stopped",
+      "value": "STOPPED"
+    },
+    {
+      "name": "state_unknown",
+      "value": "UNKNOWN"
+    },
+    {
+      "name": "log_tag",
+      "value": "MediaRemote"
+    },
+    {
+      "name": "track_title_1",
+      "value": "Morning Run"
+    },
+    {
+      "name": "track_artist_1",
+      "value": "BeatLab"
+    },
+    {
+      "name": "track_title_2",
+      "value": "Focus Mode"
+    },
+    {
+      "name": "track_artist_2",
+      "value": "ChillWave"
+    },
+    {
+      "name": "track_title_3",
+      "value": "Power Up"
+    },
+    {
+      "name": "track_artist_3",
+      "value": "EnergyKit"
+    },
+    {
+      "name": "duration_format",
+      "value": "%d:%02d"
+    },
+    {
+      "name": "entry_ability_name",
+      "value": "EntryAbility"
+    }
+  ]
+}
